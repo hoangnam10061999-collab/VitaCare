@@ -8,7 +8,7 @@ const doctors=[
 ];
 const articles=[
  ['Trước khi đến khám',5,'Cách kiểm tra giờ hẹn, tên bác sĩ và số phòng.','Mở Tra lịch trên chính trình duyệt đã tạo hẹn. Đối chiếu ngày, giờ và bác sĩ trước khi đến quầy. Nếu muốn thay đổi giờ, hủy lịch cũ và chọn một khung giờ khác. Đây là lịch minh họa, không có giá trị tại cơ sở y tế.'],
- ['Đọc bảng giá dịch vụ',6,'Các khoản được thể hiện trong bảng giá mẫu.','Mỗi dòng hiển thị một lượt khám chuyên khoa. Mức phí trong bước chọn giờ lấy từ cùng bảng dữ liệu với bảng giá. Website không mô phỏng giá xét nghiệm, thuốc hoặc các khoản phát sinh và không thu tiền.'],
+ ['Vận động mỗi ngày',6,'Đi bộ, đạp xe và vui chơi đều là vận động.','Bạn có cần tới phòng tập mới được tính là vận động? Theo Tổ chức Y tế Thế giới (WHO), đi bộ, đạp xe, chơi thể thao và tham gia trò chơi vận động đều là những hình thức hoạt động thể chất. Một quãng đi bộ tới trạm xe buýt hay một buổi chơi bóng cùng bạn bè cũng là những ví dụ gần gũi. <a class="link" href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" target="_blank" rel="noopener">Nguồn WHO · Physical activity ↗</a>'],
  ['Quản lý mã hẹn trên máy',7,'Tìm mã và hủy lịch trên thiết bị đã dùng.','Mã hẹn chỉ tra được trên cùng trình duyệt và cùng địa chỉ web. Dữ liệu cục bộ có thể mất khi xóa dữ liệu trang. Bản minh họa không dùng hồ sơ bệnh nhân. Không nhập thông tin y tế cá nhân.']
 ];
 const app=document.querySelector('#app');
